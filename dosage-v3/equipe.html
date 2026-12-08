@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Espace équipe — Projet 06.02</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/service-verres.js" defer></script>
+  <script src="js/carte.js" defer></script>
+</head>
+
+<body data-role="technicien">
+  <header>
+    <a class="logo" href="index.html">Projet 06.02</a>
+    <span class="user-label" id="user-label"></span>
+    <a class="logout-link" href="#" id="logout-link">Déconnexion</a>
+  </header>
+
+  <div class="app-layout">
+    <aside class="sidebar">
+      <h2>Mon espace</h2>
+      <nav id="sidebar-nav"></nav>
+    </aside>
+
+    <main class="app-content">
+      <h1 class="page-title">Espace équipe</h1>
+      <nav class="v2-actions carte-raccourcis" aria-label="Raccourcis de l’équipe">
+        <a class="button" href="#attention">À surveiller</a>
+        <a class="button secondary" href="#catalogue-equipe">Recettes</a>
+        <a class="button secondary" href="#themes-equipe">Sélections</a>
+        <a class="button secondary" href="#annonces-equipe">Annonces</a>
+      </nav>
+      <section id="attention" class="section" aria-live="polite"></section>
+      <section id="catalogue-equipe" class="section"></section>
+      <section id="themes-equipe" class="section"></section>
+      <section id="annonces-equipe" class="section"></section>
+      <p id="equipe-status" role="status"></p>
+    </main>
+  </div>
+</body>
+</html>

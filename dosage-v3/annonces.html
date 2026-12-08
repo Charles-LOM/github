@@ -3,12 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Boissons souhaitées — Projet 06.02</title>
+  <title>Annonces — Projet 06.02</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/app.js" defer></script>
+  <script src="js/service-verres.js" defer></script>
+  <script src="js/carte.js" defer></script>
 </head>
 
-<body data-role="technicien" data-page="drinks">
+<body data-role="technicien" data-page="announcements">
   <header>
     <a class="logo" href="index.html">Projet 06.02</a>
     <span class="user-label" id="user-label"></span>
@@ -21,18 +23,7 @@
       <nav id="sidebar-nav"></nav>
     </aside>
 
-    <main class="app-content">
-      <h1 class="page-title">Boissons souhaitées</h1>
-      <p class="muted">Ajoute les boissons à prendre en compte pour le projet.</p>
-
-      <form id="drink-form" class="form">
-        <label for="drink-name">Nom de la boisson</label>
-        <input id="drink-name" required>
-        <button type="submit">Ajouter la boisson</button>
-      </form>
-
-      <div id="drink-list" class="list"></div>
-    </main>
+    <main class="app-content"><h1 class="page-title">Annonces</h1><p><a class="button" href="equipe.html#annonces-equipe">Gérer les annonces dans l’espace équipe</a></p><div id="carte-annonces"></div></main>
   </div>
 </body>
 </html>

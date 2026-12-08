@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mon espace — Projet 06.02</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/service-verres.js" defer></script>
+  <script src="js/carte.js" defer></script>
+</head>
+
+<body data-role="client">
+  <header>
+    <a class="logo" href="index.html">Projet 06.02</a>
+    <span class="user-label" id="user-label"></span>
+    <a class="logout-link" href="#" id="logout-link">Déconnexion</a>
+  </header>
+
+  <div class="app-layout">
+    <aside class="sidebar">
+      <h2>Mon espace</h2>
+      <nav id="sidebar-nav"></nav>
+    </aside>
+
+    <main class="app-content">
+      <p class="eyebrow">Maquette de service</p>
+      <h1 class="page-title">Carte du jour</h1>
+      <nav class="v2-actions carte-raccourcis" aria-label="Raccourcis de la carte">
+        <a class="button" href="creer-verre.html">Créer mon verre</a>
+        <a class="button secondary" href="#suggestions-chef">Suggestions</a>
+        <a class="button secondary" id="favoris-raccourci" href="#favoris">Mes favoris</a>
+        <a class="button secondary" href="#dernier-verre">Mon dernier verre</a>
+      </nav>
+      <div id="reprise-rapide"></div>
+      <section class="section" id="suggestions-chef"></section>
+      <section class="section" id="favoris"></section>
+      <section class="section" id="dernier-verre"></section>
+      <section class="section" id="actualites"><h2>Actualités</h2><div id="carte-annonces"></div></section>
+    </main>
+  </div>
+</body>
+</html>

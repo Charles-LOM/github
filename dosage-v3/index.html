@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projet 06.02 — Dosage de liquides V3</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/service-verres.js" defer></script>
+  <script src="js/carte.js" defer></script>
+</head>
+
+<body class="home-page">
+  <header class="public-header">
+    <a class="logo" href="index.html">Projet <span>06.02</span></a>
+    <nav class="header-links" aria-label="Navigation principale">
+      <a href="#projet-description">Le projet</a>
+      <a href="#etapes">Les étapes</a>
+      <a href="#annonces">Annonces</a>
+    </nav>
+    <a class="login-button" href="connexion.html">Connexion</a>
+  </header>
+
+  <main class="home container">
+    <section class="home-intro" id="projet" aria-labelledby="titre-projet">
+      <div class="intro-copy">
+        <p class="eyebrow">UniLaSalle Amiens · Groupe 6.2</p>
+        <h1 id="titre-projet">Le dosage<br>de <em>liquides.</em></h1>
+        <p class="hero-description">Compose une recette, ajuste ses proportions et simule le service à partir des six réservoirs du projet.</p>
+        <a class="button" href="connexion.html">Accéder à l’espace projet <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero" aria-label="Animation interactive du projet">
+        <canvas id="hero-canvas" aria-hidden="true"></canvas>
+        <div class="glass-study" aria-hidden="true">
+          <div class="measure-vessel vessel-left"><i></i></div>
+          <div class="measure-vessel vessel-center"><i></i></div>
+          <div class="measure-vessel vessel-right"><i></i></div>
+        </div>
+        <div class="animation-controls">
+          <div class="hero-modes" role="group" aria-label="Choisir une animation">
+          <button class="mode-button active" type="button" data-mode="constellation">Constellation</button>
+          <button class="mode-button" type="button" data-mode="atelier">Atelier</button>
+          <button class="mode-button" type="button" data-mode="flux">Flux</button>
+          <button class="mode-button" type="button" data-mode="vie">Vie</button>
+          <button class="mode-button" type="button" data-mode="onde">Onde</button>
+        </div>
+
+        <p id="mode-description" class="mode-description">
+          Déplace la souris pour interagir avec les particules.
+        </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projet-description">
+      <h2>Le projet</h2>
+      <p class="muted">
+        L’objectif est de concevoir et de tester une machine qui distribue
+        plusieurs liquides selon une recette définie. Le projet associe
+        mécanique, électronique, automatisme et programmation.
+      </p>
+      <p class="note">Projet d’ingénierie · 2026–2027</p>
+    </section>
+
+    <section class="section" id="etapes">
+      <h2>Comment ça fonctionne ?</h2>
+
+      <div class="cards">
+        <article class="card">
+          <span class="card-number">01</span>
+          <h3>Choisir une recette</h3>
+          <p>L’utilisateur sélectionne une recette ou compose son propre mélange.</p>
+        </article>
+        <article class="card">
+          <span class="card-number">02</span>
+          <h3>Régler les proportions</h3>
+          <p>Les quantités de chaque liquide sont ajustées selon le volume choisi.</p>
+        </article>
+        <article class="card">
+          <span class="card-number">03</span>
+          <h3>Simuler le service</h3>
+          <p>Le prototype vérifie le stock de chaque liquide avant de déduire les quantités du service simulé.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="annonces">
+      <h2>Dernières annonces</h2>
+      <div id="annonces-accueil" class="list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Projet 06.02 · UniLaSalle Amiens
+  </footer>
+</body>
+</html>

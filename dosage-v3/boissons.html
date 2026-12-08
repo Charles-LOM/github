@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Configuration des boissons — Projet 06.02</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/configuration-boissons.css">
+
+  <script src="js/app.js" defer></script>
+  <script src="js/service-verres.js" defer></script>
+  <script src="js/carte.js" defer></script>
+  <script src="js/configuration-boissons.js" defer></script>
+</head>
+
+<body data-role="technicien" data-page="drinks">
+  <header>
+    <a class="logo" href="index.html">PROJET <span>06.02</span></a>
+    <span class="user-label" id="user-label"></span>
+    <a class="logout-link" href="#" id="logout-link">Déconnexion</a>
+  </header>
+
+  <div class="app-layout">
+    <aside class="sidebar">
+      <p class="eyebrow">ESPACE PROJET</p>
+      <h2>Mon espace</h2>
+      <nav id="sidebar-nav"></nav>
+    </aside>
+
+    <main class="app-content bottle-config-page">
+      <p class="eyebrow">RÉSERVOIRS · 6 POMPES</p>
+      <h1 class="page-title">Configuration des boissons</h1>
+      <p class="muted">
+        Renseigne le liquide, le stock disponible, la capacité du réservoir
+        et sa densité. Le dessin montre le niveau restant.
+      </p>
+
+      <form id="bottle-configuration-form">
+        <div id="bottle-grid" class="bottle-grid"></div>
+
+        <section class="water-config" id="reserve-eau">
+          <div>
+            <p class="eyebrow">RÉSERVE SÉPARÉE</p>
+            <h2>Eau</h2>
+            <p class="muted">
+              L’eau est suivie séparément des six bouteilles.
+            </p>
+          </div>
+
+          <div class="water-fields">
+            <label>
+              Quantité restante (ml)
+              <input id="water-quantity" type="number" min="0" max="10000"
+                     step="1" required>
+            </label>
+
+            <label>
+              Capacité (ml)
+              <input id="water-capacity" type="number" min="1" max="10000"
+                     step="1" required>
+            </label>
+
+            <label>
+              Densité (g/ml)
+              <input id="water-density" type="number" min="0.001" max="20"
+                     step="0.001" required>
+            </label>
+            <button type="button" class="button secondary" data-refill>Remplir la réserve d’eau</button>
+          </div>
+        </section>
+
+        <div class="bottle-config-actions">
+          <p id="bottle-config-message" class="muted" aria-live="polite">
+            Stock de simulation enregistré dans ce navigateur.
+          </p>
+          <button type="submit">Enregistrer la configuration</button>
+        </div>
+      </form>
+    </main>
+  </div>
+</body>
+</html>

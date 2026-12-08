@@ -8,7 +8,7 @@
   <script src="js/app.js" defer></script>
 </head>
 
-<body data-role="dev" data-page="logs">
+<body data-role="admin" data-page="logs">
   <header>
     <a class="logo" href="index.html">Projet 06.02</a>
     <span class="user-label" id="user-label"></span>
@@ -24,6 +24,12 @@
     <main class="app-content">
       <h1 class="page-title">Journaux des actions</h1>
       <p class="muted">Historique des actions de démonstration sur ce navigateur.</p>
+      <form id="log-filters" class="panel journal-filtres" role="search" aria-label="Filtrer le journal">
+        <label>Rechercher une action<input id="log-search" type="search" placeholder="Ex. Service simulé"></label>
+        <label>Compte<select id="log-user" aria-label="Compte"><option value="">Tous les comptes</option></select></label>
+        <button type="reset" class="button secondary">Effacer les filtres</button>
+      </form>
+      <p id="log-count" class="muted" role="status"></p>
       <div id="log-list" class="list"></div>
     </main>
   </div>

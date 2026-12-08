@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connexion — Projet 06.02</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+
+<body class="login-page">
+  <main class="login-box">
+    <a class="back-link" href="index.html">← Retour à l’accueil</a>
+
+    <h1>Connexion</h1>
+    <p class="muted">Choisis un compte fictif pour explorer la maquette.</p>
+    <form id="login-form" class="form">
+      <label for="demo-account">Compte de démonstration</label>
+      <select id="demo-account" required></select>
+      <button type="submit">Ouvrir la session fictive</button>
+    </form>
+    <details class="role-guide">
+      <summary>Droits représentés dans la maquette</summary>
+      <p>Client et VIP voient la carte, les favoris et leurs verres. Le technicien gère les réserves, la carte et les annonces. Les administrateurs et développeurs accèdent aussi aux comptes et au journal.</p>
+    </details>
+    <p class="demo-warning">Maquette locale. La sélection d’un compte simule les droits affichés. Elle ne constitue pas une authentification.</p>
+  </main>
+</body>
+</html>

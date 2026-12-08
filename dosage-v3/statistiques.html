@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comptes — Projet 06.02</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/service-verres.js" defer></script>
+  <script src="js/carte.js" defer></script>
+</head>
+
+<body data-role="admin" data-page="accounts">
+  <header>
+    <a class="logo" href="index.html">PROJET <span>06.02</span></a>
+    <span class="user-label" id="user-label"></span>
+    <a class="logout-link" href="#" id="logout-link">Déconnexion</a>
+  </header>
+
+  <div class="app-layout">
+    <aside class="sidebar">
+      <p class="eyebrow">ESPACE PROJET</p>
+      <h2>Mon espace</h2>
+      <nav id="sidebar-nav"></nav>
+    </aside>
+
+    <main class="app-content accounts-page">
+      <div class="accounts-heading">
+        <div>
+          <p class="eyebrow">ADMINISTRATION</p>
+          <h1 class="page-title">Comptes</h1>
+          <p class="muted">Consulte les comptes, leurs coordonnées et leurs grades.</p>
+        </div>
+        <span class="demo-badge">COMPTES DE DÉMONSTRATION</span>
+      </div>
+
+      <div class="accounts-layout">
+        <section class="account-explorer">
+          <div class="account-filters">
+            <label class="sr-only" for="account-search">Rechercher un compte</label>
+            <input id="account-search" type="search"
+                   placeholder="Nom, identifiant, e-mail ou téléphone">
+
+            <label class="sr-only" for="account-role-filter">Filtrer par grade</label>
+            <select id="account-role-filter">
+              <option value="tous">Tous les grades</option>
+              <option value="client">Client</option>
+              <option value="vip">VIP</option>
+              <option value="technicien">Technicien</option>
+              <option value="admin">Administrateur</option>
+              <option value="dev">Développeur</option>
+            </select>
+
+            <button id="account-sort" class="icon-button" type="button"
+                    aria-label="Trier les comptes par nom">
+              ↕
+            </button>
+          </div>
+
+          <div class="account-list-heading">
+            <span>COMPTES</span>
+            <span id="account-count">0 compte</span>
+          </div>
+
+          <div id="account-list" class="account-list"></div>
+        </section>
+
+        <section class="account-dashboard">
+          <div class="dashboard-intro">
+            <p class="eyebrow">VUE D’ENSEMBLE</p>
+            <h2>Situation des comptes</h2>
+            <p class="muted">Répartition des comptes selon leur grade.</p>
+          </div>
+
+          <div class="account-metrics">
+            <article class="metric-card selected">
+              <span>COMPTES</span>
+              <strong id="metric-total">0</strong>
+              <p>Tous les comptes de démonstration</p>
+            </article>
+            <article class="metric-card">
+              <span>CLIENTS</span>
+              <strong id="metric-client">0</strong>
+              <p>Grade client</p>
+            </article>
+            <article class="metric-card">
+              <span>VIP</span>
+              <strong id="metric-vip">0</strong>
+              <p>Grade VIP</p>
+            </article>
+            <article class="metric-card">
+              <span>TECHNICIENS</span>
+              <strong id="metric-technicien">0</strong>
+              <p>Grade technicien</p>
+            </article>
+            <article class="metric-card">
+              <span>ADMINISTRATEURS</span>
+              <strong id="metric-admin">0</strong>
+              <p>Grade administrateur</p>
+            </article>
+            <article class="metric-card">
+              <span>DÉVELOPPEURS</span>
+              <strong id="metric-dev">0</strong>
+              <p>Grade développeur</p>
+            </article>
+          </div>
+
+          <div class="account-detail-grid">
+            <section class="detail-panel">
+              <p class="eyebrow">FICHE DU COMPTE</p>
+              <div id="account-detail">
+                <p class="empty-message">Sélectionne un compte dans la liste.</p>
+              </div>
+            </section>
+
+            <section class="detail-panel role-panel">
+              <p class="eyebrow">RÉPARTITION DES GRADES</p>
+              <div id="role-breakdown"></div>
+            </section>
+          </div>
+
+          <p class="demo-warning">
+            Les comptes et leurs coordonnées sont fictifs. Les changements de grade
+            sont enregistrés uniquement dans ce navigateur.
+          </p>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

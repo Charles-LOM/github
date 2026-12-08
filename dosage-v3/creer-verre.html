@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Créer un verre — Projet 06.02</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/service-verres.js" defer></script>
+  <script src="js/carte.js" defer></script>
+</head>
+
+<body data-role="client" data-page="create-glass">
+  <header>
+    <a class="logo" href="index.html">PROJET <span>06.02</span></a>
+    <span class="user-label" id="user-label"></span>
+    <a class="logout-link" href="#" id="logout-link">Déconnexion</a>
+  </header>
+
+  <div class="app-layout">
+    <aside class="sidebar">
+      <p class="eyebrow">ESPACE PROJET</p>
+      <h2>Mon espace</h2>
+      <nav id="sidebar-nav"></nav>
+    </aside>
+
+    <main class="app-content">
+      <h1 class="page-title">Créer mon verre</h1>
+      <p class="muted">Définis un volume cible, puis répartis les millilitres entre les liquides. Le maximum est de 1 000 ml.</p>
+      <form id="composer" class="glass-form">
+        <section class="mix-preview-panel" aria-label="Aperçu">
+          <div id="glass-preview" class="glass-cup" role="img" aria-label="Verre vide"></div>
+          <p id="mix-total" class="mix-total"></p>
+          <progress id="dose-progress" max="250" value="0" aria-label="Remplissage du verre"></progress>
+          <p id="composer-stock" class="muted"></p>
+        </section>
+        <div class="glass-controls">
+          <label>Nom de la recette<input name="name" value="Mon verre" required maxlength="60"></label>
+          <label>Volume cible (ml)<input name="volume" type="number" value="250" min="1" max="1000" step="1" required></label>
+          <fieldset class="mix-fieldset"><legend>Quantité par liquide</legend><p class="muted">Le stock disponible apparaît sous chaque liquide. Tu peux réduire une dose même si le verre dépasse le volume cible.</p>
+            <div id="composer-liquids"></div>
+          </fieldset>
+          <div class="v2-actions">
+            <button type="button" class="button secondary" id="complete-water">Compléter avec de l’eau</button>
+            <button type="button" class="button secondary" id="undo-dose">Annuler la dernière action</button>
+          </div>
+          <div class="form-actions">
+            <button type="submit">Voir le récapitulatif</button>
+            <button type="button" class="button secondary" id="save-recipe">Enregistrer la recette</button>
+          </div>
+        </div>
+      </form>
+      <p id="compose-status" role="status"></p>
+      <section class="section"><h2>Mes recettes</h2><div id="mes-recettes"></div></section>
+    </main>
+  </div>
+</body>
+</html>
